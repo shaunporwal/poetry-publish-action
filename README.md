@@ -1,7 +1,7 @@
 # Poetry Python Package Testing & Publishing Action
 
 ![GitHub Action Status](https://img.shields.io/github/workflow/status/YOUR_USERNAME/poetry-publish-action/Poetry%20Python%20Package%20Testing%20&%20Publishing)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A GitHub Action that automates the testing and publishing of Python packages using Poetry. This action handles testing across multiple Python versions and manages publishing to both TestPyPI and PyPI with version checks to prevent duplicate uploads.
 
@@ -90,4 +90,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
